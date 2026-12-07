@@ -1,16 +1,31 @@
-## Hi there 👋
+Peter Mbui
 
-<!--
-**cypher-X760/cypher-X760** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student focused on software engineering, problem-solving, and building practical software.
 
-Here are some ideas to get you started:
+I'm interested in understanding how software systems work, from fundamental programming concepts to complete applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current Focus
+
+Strengthening programming and computer science fundamentals.
+
+Developing software engineering skills.
+
+Exploring Linux and system-level programming.
+
+Building practical projects and learning through implementation.
+
+Technologies & Tools
+
+Languages: C, JavaScript, HTML, CSS
+
+Databases: MariaDB
+
+Environment: Linux
+
+Tools: Git, GitHub, VS Code
+
+Current Interests
+
+Software design, data structures and algorithms, web development, and secure software development.
+
+Explore. Learn. Build.
